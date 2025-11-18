@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+   
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="nav-container">
+        <div class="logo">MyPortfolio</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+      <div class="section-header">
+        <h2>Welcome to My Portfolio</h2>
+        <div class="divider"></div>
+        <p>
+          I'm a passionate web developer creating amazing digital experiences
+        </p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="section-header">
+        <h2>About Me</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="about-content">
+        <div class="about-text">
+          <h3>Hello, I'm John Doe</h3>
+          <p>
+            I'm a full-stack web developer with over 5 years of experience
+            creating responsive and user-friendly websites. I specialize in
+            HTML, CSS, JavaScript, and various modern frameworks.
+          </p>
+          <p>
+            My passion lies in solving complex problems and creating intuitive
+            digital experiences that make people's lives easier.
+          </p>
+
+          <!-- Local Links Example -->
+          <h4>Quick Links:</h4>
+          <ul>
+            <li><a href="#work">View My Work</a></li>
+            <li><a href="#resume">Check My Resume</a></li>
+            <li><a href="#contact">Get In Touch</a></li>
+          </ul>
+        </div>
+        <div class="profile-image">
+          <img
+            src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg"
+            alt="Profile Picture"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work">
+      <div class="section-header">
+        <h2>My Work</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">Project 1</div>
+          <div class="project-info">
+            <h3>E-commerce Website</h3>
+           
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">Project 2</div>
+          <div class="project-info">
+            <h3>Task Management App</h3>
+         
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">Project 3</div>
+          <div class="project-info">
+            <h3>Portfolio Website</h3>
+           
+          </div>
+        </div>
+      </div>
+
+      <!-- Video Example -->
+      <div class="audio-section">
+        <h3>Project Demo Video</h3>
+        <video width="100%" controls>
+          <source
+            src="https://videos.pexels.com/video-files/2278095/2278095-hd_1920_1080_30fps.mp4"
+            type="video/mp4"
+          />
+          Your browser does not support the video tag.
+        </video>
+        <p>
+          <em>Note: Add your actual video file to replace this placeholder</em>
+        </p>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume">
+      <div class="section-header">
+        <h2>Resume</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="resume-content">
+        <div class="education">
+          <h3>Education</h3>
+          <ul class="education-list">
+            <li class="education-item">
+              <h4>High School Diploma</h4>
+              <div class="date">2019 - 2022</div>
+            </li>
+          </ul>
+
+          <h3>Skills</h3>
+          <ul class="skills-list">
+            <li>HTML/CSS</li>
+            <li>JavaScript</li>
+            <li>Git</li>
+            <li>UI/UX Design</li>
+          </ul>
+
+          <!-- Audio Example -->
+          <div class="audio-section">
+            <h3>My Introduction Audio</h3>
+            <audio controls>
+              <source
+                src="https://audio-previews.elements.envatousercontent.com/files/657676353/preview.mp3?response-content-disposition=attachment%3B+filename%3D%22USLML4S-velvet-night-r-b-groove.mp3%22"
+                type="audio/mpeg"
+              />
+              Your browser does not support the audio element.
+            </audio>
+            
+          </div>
+        </div>
+      </div>
+
+     
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="section-header">
+        <h2>Contact Me</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Get In Touch</h3>
+          <p>
+            Feel free to reach out for collaborations or just a friendly hello
+          </p>
+          <ul class="contact-details">
+            <li>📧 Email: john.doe@example.com</li>
+            <li>📞 Phone: +212 123-4567</li>
+            <li>📍 Location: Agadir, Morocco</li>
+          </ul>
+        </div>
+        <div class="contact-form">
+          <!-- HTML Form -->
+          <form action="#" method="POST">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select a subject</option>
+                <option value="work">Work Inquiry</option>
+                <option value="collaboration">Collaboration</option>
+                <option value="question">General Question</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <p>Connect with me on social media</p>
+        <ul class="social-links">
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+        <div class="copyright">
+          <p>&copy; 2025 John Doe. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
